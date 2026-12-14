@@ -4,6 +4,14 @@ FPS Booster raises the built-in frame rate cap in **Call of Duty: Infinite Warfa
 
 It removes a limit rather than making the game run faster: you will only see higher frame rates if your hardware can render them.
 
+> [!TIP]
+> **For the smoothest result, pair FPS Booster with your graphics driver's frame generation:**
+>
+> - **NVIDIA (RTX 40 and 50 series):** turn on **Smooth Motion** for the game in the NVIDIA App.
+> - **AMD (Radeon RX 6000 series and newer):** turn on **AMD Fluid Motion Frames** in AMD Software: Adrenalin Edition.
+>
+> Both can roughly double the frame rate you see. Set the cap to a frame rate your GPU can hold steadily, such as 60 to 120, and turn off V-Sync in the game. Generated frames add a little input delay and can cause small visual artifacts, so turn the feature off if you notice either.
+
 > [!WARNING]
 > FPS Booster changes a value in the running game's memory. This may break the game's terms of service or trigger anti-cheat. Use it offline, and at your own risk.
 
