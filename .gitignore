@@ -1,0 +1,6 @@
+*.exe
+*.obj
+*.res
+*.ini
+*.log
+*.log.old
